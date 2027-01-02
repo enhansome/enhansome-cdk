@@ -1,6 +1,6 @@
 # Awesome CDK with stars
 
-> Curated list of awesome [AWS Cloud Development Kit](https://github.com/awslabs/aws-cdk) ⭐ 12,998 | 🐛 2,941 | 🌐 TypeScript | 📅 2026-12-02 (AWS CDK) open-source projects, guides, blogs and other resources.
+> Curated list of awesome [AWS Cloud Development Kit](https://github.com/awslabs/aws-cdk) ⭐ 13,029 | 🐛 3,060 | 🌐 TypeScript | 📅 2027-01-01 (AWS CDK) open-source projects, guides, blogs and other resources.
 
 The AWS Cloud Development Kit (AWS CDK) is an open-source software development framework for defining cloud infrastructure in code.
 
@@ -39,7 +39,7 @@ This section includes code libraries in various programming languages which vend
 
 ### Databases
 
-* [cdk-dynamo-table-viewer](https://github.com/eladb/cdk-dynamo-table-viewer) ⭐ 125 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Exposes the contents of an Amazon DynamoDB table through a public HTML page.
+* [cdk-dynamo-table-viewer](https://github.com/eladb/cdk-dynamo-table-viewer) ⭐ 125 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-28 - Exposes the contents of an Amazon DynamoDB table through a public HTML page.
 * [aws-cdk-dynamodb-seeder](https://github.com/elegantdevelopment/aws-cdk-dynamodb-seeder) ⭐ 38 | 🐛 18 | 🌐 TypeScript | 📅 2023-01-06 - A simple CDK seeder for DynamoDB.
 * [cdk-postgresql](https://github.com/botpress/cdk-postgresql) ⭐ 26 | 🐛 6 | 🌐 TypeScript | 📅 2026-10-20 - AWS CDK Constructs for PostgreSQL.
 * [cdk-sqlserver-seeder](https://github.com/kolomied/cdk-sqlserver-seeder) ⭐ 9 | 🐛 18 | 🌐 PowerShell | 📅 2023-01-06 - CDK construct that executes custom SQL scripts against SQL Server database.
@@ -48,13 +48,13 @@ This section includes code libraries in various programming languages which vend
 ### Static Websites
 
 * [cdk-static-website](https://github.com/cloudcomponents/cdk-components/blob/master/packages/cdk-static-website) ⭐ 636 | 🐛 54 | 🌐 TypeScript | 📅 2024-09-15 - CDK component that creates a static website using S3, configures CloudFront (CDN) and maps a custom domain via Route53 (DNS).
-* [ness](https://github.com/nessjs/ness) ⭐ 632 | 🐛 11 | 🌐 TypeScript | 📅 2022-10-14 - CDK powered CLI tool for deploying static sites to your AWS account.
+* [ness](https://github.com/nessjs/ness) ⭐ 630 | 🐛 11 | 🌐 TypeScript | 📅 2022-10-14 - CDK powered CLI tool for deploying static sites to your AWS account.
 
 ### Security
 
 * [cdk-cloudfront-authorization](https://github.com/cloudcomponents/cdk-constructs/tree/master/packages/cdk-cloudfront-authorization) ⭐ 636 | 🐛 54 | 🌐 TypeScript | 📅 2024-09-15 - CloudFront with Cognito authentication using Lambda\@Edge.
-* [cdk-iam-floyd](https://github.com/udondan/iam-floyd) ⭐ 570 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-02 - IAM policy statement generator with fluent interface.
-* [aws-firewall-factory](https://github.com/globaldatanet/aws-firewall-factory) ⭐ 257 | 🐛 16 | 🌐 TypeScript | 📅 2025-11-17 - Deploy, update, and stage your WAFs while managing them centrally via FMS.
+* [cdk-iam-floyd](https://github.com/udondan/iam-floyd) ⭐ 569 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-31 - IAM policy statement generator with fluent interface.
+* [aws-firewall-factory](https://github.com/globaldatanet/aws-firewall-factory) ⭐ 255 | 🐛 16 | 🌐 TypeScript | 📅 2025-11-17 - Deploy, update, and stage your WAFs while managing them centrally via FMS.
 * [c3](https://github.com/SSHcom/c3) ⚠️ Archived - Enables compliancy with privacy and security best practices.
 * [cdk-passwordless](https://github.com/farminf/aws-cdk-passwordless) ⭐ 19 | 🐛 37 | 🌐 JavaScript | 📅 2023-01-04 - Construct for having passwordless authentication using userpool.
 * [cdk-iam-generator](https://github.com/srihariph/cdk-iam-generator) ⭐ 19 | 🐛 9 | 🌐 TypeScript | 📅 2022-03-26 - Construct to generate IAM Managed Policies and IAM Roles using JSON Configuration.
@@ -74,12 +74,12 @@ This section includes code libraries in various programming languages which vend
 ### CI/CD
 
 * [cdk-blue-green-container-deployment](https://github.com/cloudcomponents/cdk-constructs/tree/master/packages/cdk-blue-green-container-deployment) ⭐ 636 | 🐛 54 | 🌐 TypeScript | 📅 2024-09-15 - Blue/Green container deployment with CodeDeploy.
-* [aws-delivlib](https://github.com/awslabs/aws-delivlib) ⭐ 377 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Synthesizes CI/CD pipelines for multi-language software delivery (used by the CDK itself).
+* [aws-delivlib](https://github.com/awslabs/aws-delivlib) ⭐ 377 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-28 - Synthesizes CI/CD pipelines for multi-language software delivery (used by the CDK itself).
 
 ### Monitoring
 
-* [cdk-monitoring-constructs](https://github.com/cdklabs/cdk-monitoring-constructs) ⭐ 554 | 🐛 67 | 🌐 TypeScript | 📅 2026-11-30 - Use high-level APIs to create monitoring for your AWS apps. Generates dashboards automatically.
-* [cdk-watchful](https://github.com/eladb/cdk-watchful) ⭐ 540 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - Automatic dashboards and alarms for CDK apps.
+* [cdk-monitoring-constructs](https://github.com/cdklabs/cdk-monitoring-constructs) ⭐ 553 | 🐛 85 | 🌐 TypeScript | 📅 2027-01-01 - Use high-level APIs to create monitoring for your AWS apps. Generates dashboards automatically.
+* [cdk-watchful](https://github.com/eladb/cdk-watchful) ⭐ 539 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-28 - Automatic dashboards and alarms for CDK apps.
 * [aws-cdk-billing-alarm](https://github.com/alvyn279/aws-cdk-billing-alarm) ⭐ 26 | 🐛 6 | 🌐 TypeScript | 📅 2023-03-05 - Construct that sets up email alerts for exceeding an amount on your AWS bill.
 
 ### Workflows
@@ -90,49 +90,49 @@ This section includes code libraries in various programming languages which vend
 * [cdk-codecommit-backup](https://github.com/cloudcomponents/cdk-components/tree/master/packages/cdk-codecommit-backup) ⭐ 636 | 🐛 54 | 🌐 TypeScript | 📅 2024-09-15 - Backup CodeCommit repositories to S3.
 * [cdk-developer-tools-notifications](https://github.com/cloudcomponents/cdk-constructs/tree/master/packages/cdk-developer-tools-notifications) ⭐ 636 | 🐛 54 | 🌐 TypeScript | 📅 2024-09-15 - Slack / Microsoft Teams / Email notifications for developer tools: CodeCommit, CodeBuild, CodeDeploy, CodePipeline.
 * [aws-pdf-textract-pipeline](https://github.com/aeksco/aws-pdf-textract-pipeline) ⭐ 166 | 🐛 5 | 🌐 TypeScript | 📅 2024-06-05 - ETL pipeline for crawling PDFs from the Web using Puppeteer and transforming their contents into structured data using AWS Textract and storing the results in DynamoDB.
-* [Alexa Deployment Pipeline](https://github.com/taimos/cdk-constructs/tree/master/lib/alexa) ⚠️ Archived - Construct which creates a CodePipeline to deploy Alexa Skills to Lambda and to the Developer console using AWS SAM and DeployToAlexa action.
+* [Alexa Deployment Pipeline](https://github.com/taimos/cdk-constructs/tree/master/lib/alexa) - Construct which creates a CodePipeline to deploy Alexa Skills to Lambda and to the Developer console using AWS SAM and DeployToAlexa action.
 
 ### Multi-accounts setup
 
-* [cdk-organizations](https://github.com/pepperize/cdk-organizations) ⭐ 183 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-01 - CDK constructs that helps to provision AWS Organization, Organizational Units (OU), Accounts and Policies.
+* [cdk-organizations](https://github.com/pepperize/cdk-organizations) ⭐ 182 | 🐛 20 | 🌐 TypeScript | 📅 2026-12-08 - CDK constructs that helps to provision AWS Organization, Organizational Units (OU), Accounts and Policies.
 * [aws-bootstrap-kit](https://github.com/awslabs/aws-bootstrap-kit) ⚠️ Archived - Creates a multi-account set-up with AWS Organization, AWS SSO, DNS, and AWS CodePipeline.
 
 ## High-Level Frameworks
 
-* [SST](https://github.com/serverless-stack/serverless-stack) ⭐ 26,480 | 🐛 370 | 🌐 TypeScript | 📅 2026-11-14 - An open source framework for building serverless applications with CDK. It features a Live Lambda Development environment, to test and debug Lambda functions locally without having to redeploy them.
-* [punchcard](https://github.com/punchcard/punchcard) ⭐ 514 | 🐛 41 | 🌐 TypeScript | 📅 2021-12-09 - TypeScript framework to unify infrastructure and runtime code for the CDK, so you can declare constructs and implement runtime logic within the context of one Node.js application.
+* [SST](https://github.com/serverless-stack/serverless-stack) ⭐ 26,536 | 🐛 378 | 🌐 TypeScript | 📅 2026-11-14 - An open source framework for building serverless applications with CDK. It features a Live Lambda Development environment, to test and debug Lambda functions locally without having to redeploy them.
+* [punchcard](https://github.com/punchcard/punchcard) ⭐ 512 | 🐛 41 | 🌐 TypeScript | 📅 2021-12-09 - TypeScript framework to unify infrastructure and runtime code for the CDK, so you can declare constructs and implement runtime logic within the context of one Node.js application.
 * [Datajob](https://github.com/vincentclaes/datajob) ⭐ 111 | 🐛 19 | 🌐 Python | 📅 2023-02-08 - Build and deploy a serverless data pipeline or machine learning pipeline on AWS with no effort.
 * [aws-cdk-pure](https://github.com/fogfish/aws-cdk-pure) ⭐ 95 | 🐛 10 | 🌐 TypeScript | 📅 2023-01-07 - A toolkit to develop purely functional and high-order cloud components with AWS CDK.
 * [cdk-stepfunctions-patterns](https://github.com/kolomied/cdk-stepfunctions-patterns) ⭐ 68 | 🐛 0 | 🌐 TypeScript | 📅 2020-12-15 - A set of Step Functions high-level resiliency patterns.
-* [Orkestra](https://github.com/knowsuchagency/orkestra) ⭐ 51 | 🐛 1 | 🌐 Python | 📅 2024-02-05 - An event-driven alternative to Airflow built on the AWS CDK and Step Functions.
+* [Orkestra](https://github.com/knowsuchagency/orkestra) ⭐ 52 | 🐛 1 | 🌐 Python | 📅 2024-02-05 - An event-driven alternative to Airflow built on the AWS CDK and Step Functions.
 
 ## Scaffolding
 
-* [ReactJS + Cognito + CDK Starter](https://github.com/vbudilov/reactjs-cognito-starter) ⭐ 189 | 🐛 4 | 🌐 JavaScript | 📅 2025-02-20 - Starter project for ReactJS + Amazon Cognito + Amazon Amplify Framework with AWS CDK support.
+* [ReactJS + Cognito + CDK Starter](https://github.com/vbudilov/reactjs-cognito-starter) ⭐ 188 | 🐛 4 | 🌐 JavaScript | 📅 2025-02-20 - Starter project for ReactJS + Amazon Cognito + Amazon Amplify Framework with AWS CDK support.
 * [create-cdk-app](https://github.com/cdk-tools/create-cdk-app) ⭐ 20 | 🐛 12 | 🌐 TypeScript | 📅 2022-06-22 - Create CDK apps from templates.
 * [cra-template-aws-cdk](https://github.com/luisfarzati/rnbw-aws-cdk/tree/master/packages/cra-template-aws-cdk) ⭐ 16 | 🐛 10 | 🌐 JavaScript | 📅 2023-01-05 - Create React App template using AWS CDK for out of the box, simple provisioning of serverless React apps.
 * [awscdk-jsii-template](https://github.com/pahud/awscdk-jsii-template) ⚠️ Archived - A GitHub template repository to generate a ready environment to build, test and publish your [JSII](\(https://github.com/aws/jsii\)) construct lib for AWS CDK.
 
 ## Language Support
 
-* [aws-lambda-nodejs-esbuild](https://github.com/floydspace/aws-lambda-nodejs-esbuild) ⭐ 69 | 🐛 4 | 🌐 TypeScript | 📅 2021-07-19 - Alternative Node.js lambda CDK construct, using [esbuild](https://github.com/evanw/esbuild) ⭐ 40,238 | 🐛 727 | 🌐 Go | 📅 2026-08-09.
+* [aws-lambda-nodejs-esbuild](https://github.com/floydspace/aws-lambda-nodejs-esbuild) ⭐ 69 | 🐛 4 | 🌐 TypeScript | 📅 2021-07-19 - Alternative Node.js lambda CDK construct, using [esbuild](https://github.com/evanw/esbuild) ⭐ 40,416 | 🐛 786 | 🌐 Go | 📅 2026-08-09.
 * [aws-lambda-nodejs-webpack](https://github.com/vvo/aws-lambda-nodejs-webpack) ⚠️ Archived - Alternative Node.js lambda CDK construct, using [webpack](https://webpack.js.org/).
 * [aws-cdk-maven-plugin](https://github.com/LinguaRobot/aws-cdk-maven-plugin) ⭐ 14 | 🐛 13 | 🌐 Java | 📅 2023-01-27 - A plugin to define and deploy your AWS CDK applications using Java and Maven.
 * [AWS-CDK-Kotlin-DSL](https://github.com/justincase-jp/AWS-CDK-Kotlin-DSL) ⚠️ Archived - A Wrapper library of [AWS CDK Java](https://mvnrepository.com/artifact/software.amazon.awscdk). CI automatically generates code and deploys it by daily.
 
 ## Library Publishing
 
-* [jsii-publish](https://github.com/udondan/jsii-publish) ⚠️ Archived - A [Docker image](https://hub.docker.com/r/udondan/jsii-publish) and [GitHub action](https://github.com/marketplace/actions/jsii-publish) to build and publish CDK constructs created via [JSII](https://github.com/aws/jsii) ⭐ 2,870 | 🐛 156 | 🌐 TypeScript | 📅 2026-12-02.
+* [jsii-publish](https://github.com/udondan/jsii-publish) ⚠️ Archived - A [Docker image](https://hub.docker.com/r/udondan/jsii-publish) and [GitHub action](https://github.com/marketplace/actions/jsii-publish) to build and publish CDK constructs created via [JSII](https://github.com/aws/jsii) ⭐ 2,869 | 🐛 162 | 🌐 TypeScript | 📅 2026-12-30.
 * [GitHub Action](https://github.com/marketplace/actions/aws-cdk-action) - GitHub Action for AWS CDK.
 
 ## Tools
 
-* [CDK-Dia](https://github.com/pistazie/cdk-dia) ⭐ 972 | 🐛 35 | 🌐 JavaScript | 📅 2026-09-27 - Automatic infrastructure diagrams for AWS CDK.
+* [CDK-Dia](https://github.com/pistazie/cdk-dia) ⭐ 970 | 🐛 35 | 🌐 JavaScript | 📅 2026-09-27 - Automatic infrastructure diagrams for AWS CDK.
 
 ## Training Materials and Sample Code
 
-* [Official CDK Examples](https://github.com/aws-samples/aws-cdk-examples) ⭐ 5,661 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-15 - A set of example projects for the AWS CDK.
-* [CDK Patterns](https://github.com/cdk-patterns/serverless) ⭐ 2,344 | 🐛 116 | 🌐 TypeScript | 📅 2024-01-30 - An opensource collection of serverless architecture patterns built with CDK.
+* [Official CDK Examples](https://github.com/aws-samples/aws-cdk-examples) ⭐ 5,672 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-17 - A set of example projects for the AWS CDK.
+* [CDK Patterns](https://github.com/cdk-patterns/serverless) ⭐ 2,340 | 🐛 116 | 🌐 TypeScript | 📅 2024-01-30 - An opensource collection of serverless architecture patterns built with CDK.
 * [Open CDK Guide](https://github.com/kevinslin/open-cdk) ⭐ 866 | 🐛 2 | 📅 2021-07-04 - Open source guide on CDK and best practices.
 * [GitHub Changelog Crawler](https://github.com/aws-samples/aws-cdk-changelogs-demo) ⚠️ Archived - A fully fledged CDK app written by Nathan Peck which uses Fargate, API Gateway, Lambda, CloudFront, S3, ElastiCache, and Dynamodb.
 * [React SPA with server-side rendering on AWS Lambda](https://sbstjn.com/serverless-create-react-app-server-side-rendering-ssr-lamda.html) - The [cra-serverless](https://github.com/sbstjn/cra-serverless) ⭐ 165 | 🐛 4 | 🌐 TypeScript | 📅 2020-06-15 project is a serverless architecture to add pre-rendering to a React website created with [create-react-app](https://create-react-app.dev).
@@ -140,7 +140,7 @@ This section includes code libraries in various programming languages which vend
 * [nextjs-vercel-aws-cdk-example](https://github.com/vvo/nextjs-vercel-aws-cdk-example) ⚠️ Archived - A PostgreSQL (RDS), EventBridge (crons) and SNS (background jobs) example along with a Next.js application.
 * [ECS with CI/CD](https://github.com/rix0rrr/cdk-ecs-demo) ⭐ 42 | 🐛 9 | 🌐 TypeScript | 📅 2022-12-09 - Demo of deploying ECS application using CDK.
 * [Create a CI/CD pipeline using CodePipeline and CodeBuild](https://sbstjn.com/deploy-react-cra-with-cdk-codepipeline-and-codebuild.html) - The [cra-pipeline](https://github.com/sbstjn/cra-pipeline) ⭐ 41 | 🐛 6 | 🌐 TypeScript | 📅 2020-06-07 project on GitHub shows an AWS CodePipeline with AWS CodeBuild to deploy a static React application.
-* [Create and Publish CDK Constructs Using projen and jsii](https://github.com/seeebiii/projen-test) ⭐ 38 | 🐛 7 | 🌐 TypeScript | 📅 2023-03-06 - A step-by-step guide with sample code to create a new CDK construct using [projen](https://github.com/projen/projen) ⭐ 2,964 | 🐛 221 | 🌐 TypeScript | 📅 2026-12-02 and `jsii` and publish it to npm, Maven Central, PyPi and NuGet.
+* [Create and Publish CDK Constructs Using projen and jsii](https://github.com/seeebiii/projen-test) ⭐ 38 | 🐛 7 | 🌐 TypeScript | 📅 2023-03-06 - A step-by-step guide with sample code to create a new CDK construct using [projen](https://github.com/projen/projen) ⭐ 2,964 | 🐛 238 | 🌐 TypeScript | 📅 2027-01-01 and `jsii` and publish it to npm, Maven Central, PyPi and NuGet.
 * [dilbert-feed](https://github.com/mlafeldt/dilbert-feed) ⚠️ Archived - A serverless application written in Go that allows you to enjoy Dilbert in your RSS feed reader without any ads.
 * [Example of REST API built with CDK](https://github.com/shaftoe/api-l3x-in) ⚠️ Archived - Source code that powers REST APIs at <https://api.l3x.in/>.
 * [Mini Tutorial: Setup AWS Lambda + ACM + API Gateway with AWS Cloud Development Kit](https://github.com/shaftoe/api-gateway-lambda-cdk-example) ⚠️ Archived - Deploy a functional public API that receives an HTML form (e.g. /contact\_us.html) POST request and delivers its data to Pushover notification service.
@@ -193,14 +193,14 @@ This section includes code libraries in various programming languages which vend
 ## Related Projects
 
 * [cdktf](https://github.com/hashicorp/terraform-cdk) ⚠️ Archived - Define infrastructure resources using programming constructs and provision them using HashiCorp Terraform.
-* [cdk8s](https://github.com/awslabs/cdk8s/) ⭐ 4,859 | 🐛 69 | 🌐 JavaScript | 📅 2026-12-02 - Define Kubernetes native apps and abstractions using object-oriented programming.
-* [jsii](https://github.com/awslabs/jsii) ⭐ 2,870 | 🐛 156 | 🌐 TypeScript | 📅 2026-12-02 - JavaScript interop interface, the technology that CDK uses to create language bindings (currently supports .NET, Java and Python).
+* [cdk8s](https://github.com/awslabs/cdk8s/) ⭐ 4,863 | 🐛 79 | 🌐 JavaScript | 📅 2027-01-01 - Define Kubernetes native apps and abstractions using object-oriented programming.
+* [jsii](https://github.com/awslabs/jsii) ⭐ 2,869 | 🐛 162 | 🌐 TypeScript | 📅 2026-12-30 - JavaScript interop interface, the technology that CDK uses to create language bindings (currently supports .NET, Java and Python).
 * [cdktg](https://github.com/hupe1980/cdk-threagile) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2022-06-30 - Agile Threat Modeling as Code.
 
 ## Tips & Tricks
 
 * [Reflect on the CDK Type System](https://gist.github.com/eladb/68a009cf9c953b04a637bac5c40afdbc) - Explore the CDK's type system.
-* [Testing Your Construct Library CodeBuild Configuration Locally](https://github.com/aws/aws-codebuild-docker-images/tree/master/local_builds) ⭐ 1,164 | 🐛 81 | 🌐 Dockerfile | 📅 2026-10-30 - With the `jsii/superchain:latest` Docker Image.
+* [Testing Your Construct Library CodeBuild Configuration Locally](https://github.com/aws/aws-codebuild-docker-images/tree/master/local_builds) ⭐ 1,164 | 🐛 85 | 🌐 Dockerfile | 📅 2026-12-17 - With the `jsii/superchain:latest` Docker Image.
 
 ## Contributing
 
@@ -208,4 +208,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
